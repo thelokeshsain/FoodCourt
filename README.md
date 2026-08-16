@@ -1,76 +1,61 @@
-# 🍔 FoodCourt — Android Food Ordering System
+# FoodCourt — Android Food Ordering Application
 
-A native Android mobile application built in Java for cafeteria item discovery, shopping cart management, user ordering, and administrative food menu management.
-
----
-
-## ✨ Features
-
-* **User Authentication:** User login, account registration, and personalized profile management.
-* **Food Item Catalog:** Browse food menus with categories, pricing, item descriptions, and visual cards.
-* **Shopping Cart & Checkout:** Add items to cart, adjust quantities, review order totals, and submit checkout requests.
-* **Order History & Tracking:** Detailed order confirmation summaries, past order listings, and order item breakdowns.
-* **Admin Management Dashboard:** Administrative login portal to add, edit, and manage available food items and inspect registered users.
+A native Android mobile application built in Java for cafeteria menu browsing, cart checkout, order history viewing, and admin food management.
 
 ---
 
-## 🛠️ Tech Stack
+## Features
 
-* **Platform:** Android Mobile (API Min SDK 24 / Target SDK 34)
+* **User Authentication:** User login, registration, and profile viewing.
+* **Menu Browsing:** Food item catalog with categories, prices, and item descriptions.
+* **Cart & Orders:** Add items to cart, compute totals, place orders, and review past order history.
+* **Admin Dashboard:** Admin login with tools to add, edit, and manage food items and view registered users.
+
+---
+
+## Tech Stack
+
+* **Platform:** Android Mobile (Min SDK 24 / Target SDK 34, Compile SDK 34)
 * **Language:** Java
 * **Build System:** Gradle (`build.gradle.kts`)
-* **Backend Services:** Google Services / Firebase integration
+* **Backend Services:** Google Services / Firebase
 
 ---
 
-## 📁 Key Activity Architecture
+## Key Activities
 
 ```
 app/src/main/java/com/example/foodcourt/
-├── IntroActivity.java                # Application onboarding splash/intro
-├── LoginActivity.java                # Customer login authentication
-├── RegistrationActivity.java         # New customer account registration
-├── UserDashboardActivity.java        # Main catalog & menu browsing dashboard
-├── FoodItemDetailsActivity.java      # Food description & detail viewer
-├── CartActivity.java                 # Cart management & price calculation
-├── OrderSummaryActivity.java         # Order checkout confirmation
-├── OrderHistoryActivity.java         # Customer past orders archive
-├── AdminLoginActivity.java           # Store administrator login
-├── AdminDashboardActivity.java       # Admin control panel
-├── AddFoodActivity.java              # Admin food item creator
-└── EditFoodActivity.java             # Admin food item editor
+├── IntroActivity.java                # Welcome screen
+├── LoginActivity.java                # User login
+├── RegistrationActivity.java         # Account registration
+├── UserDashboardActivity.java        # Menu and food catalog
+├── FoodItemDetailsActivity.java      # Food item view
+├── CartActivity.java                 # Cart and total calculation
+├── OrderSummaryActivity.java         # Order confirmation
+├── OrderHistoryActivity.java         # Customer past orders
+├── AdminLoginActivity.java           # Admin login
+├── AdminDashboardActivity.java       # Admin dashboard
+├── AddFoodActivity.java              # Add food item
+└── EditFoodActivity.java             # Edit food item
 ```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
-* **Android Studio:** Hedgehog (2023.1.1) or newer
-* **Java Development Kit (JDK):** JDK 17 or higher
-* **Android SDK:** API Level 34
+* Android Studio (2023.1+ or newer)
+* JDK 17
+* Android SDK 34
 
-### Building & Running
+### Running the App
 
-1. **Clone the repository:**
+1. Clone the repository:
    ```bash
    git clone https://github.com/thelokeshsain/FoodCourt.git
    ```
-
-2. **Open in Android Studio:**
-   * Launch Android Studio.
-   * Select **Open** and choose the `FoodCourt` directory.
-
-3. **Sync Gradle:**
-   * Allow Android Studio to download dependencies and sync Gradle files.
-
-4. **Run the App:**
-   * Select an Android Virtual Device (AVD) running Android 7.0 (API 24) or higher.
-   * Click **Run (Shift + F10)**.
-
----
-
-## 📄 License
-
-Created for educational and Android application development demonstrations.
+2. Open the project in Android Studio.
+3. Allow Gradle to sync dependencies.
+4. Run on an Android emulator or device running Android 7.0 (API 24) or higher.
