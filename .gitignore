@@ -1,0 +1,125 @@
+# ==============================================================================
+# Reusable Security-First .gitignore
+# Covers: Secrets/Credentials, Node.js/TypeScript, Python, PHP, Android,
+#         Terraform/IaC, Docker, IDEs, and OS artifacts.
+# ==============================================================================
+
+# --- Secrets, Keys & Environment Files (CRITICAL) ---
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+!**/release-instructions.md
+# google-services.json  # Kept tracked: public Firebase client config (not a secret)
+GoogleService-Info.plist
+service-account*.json
+serviceAccountKey.json
+*firebase-adminsdk*.json
+credentials.json
+client_secret*.json
+secrets.yml
+secrets.yaml
+.npmrc
+.pypirc
+.netrc
+id_rsa
+id_ed25519
+
+# --- Node.js / JavaScript / TypeScript / Next.js / Vite ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp
+.pnp.js
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.egg-info/
+eggs/
+.eggs/
+wheels/
+*.whl
+
+# --- PHP / Composer / XAMPP ---
+vendor/
+composer.phar
+.phpunit.result.cache
+*.log
+
+# --- Android / Gradle / Java ---
+*.apk
+*.aab
+*.ap_
+*.dex
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+**/build/
+*.iml
+.idea/
+
+# --- Terraform / Infrastructure as Code ---
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# --- Databases & Local State ---
+*.sqlite
+*.sqlite3
+*.db
+dump.rdb
+
+# --- OS & Editor Artifacts ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
