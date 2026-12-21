@@ -57,7 +57,7 @@ dependencies {
     implementation("com.cashfree.pg:api:2.1.23")
     implementation("com.cashfree.pg:core:2.0.1")
 
-    implementation ("com.google.code.gson:gson:2.8.8")
+    implementation ("com.google.code.gson:gson:2.15.0")
 
 
 
