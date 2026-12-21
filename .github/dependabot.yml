@@ -1,6 +1,6 @@
 # ==============================================================================
-# Reusable Dependabot Configuration (.github/dependabot.yml)
-# Remove or comment out ecosystems not present in the target repository.
+# Dependabot Configuration (.github/dependabot.yml)
+# Only includes ecosystems verified present in this repository.
 # ==============================================================================
 
 version: 2
@@ -14,14 +14,8 @@ updates:
         patterns:
           - "*"
 
-  - package-ecosystem: "npm"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
-
-  - package-ecosystem: "pip"
-    directory: "/"
+  - package-ecosystem: "gradle"
+    directory: "/app"
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
