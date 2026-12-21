@@ -47,7 +47,7 @@ dependencies {
     implementation("androidx.recyclerview:recyclerview:1.3.0") // Specific RecyclerView version
 
     // Image loading (Glide)
-    implementation("com.github.bumptech.glide:glide:4.12.0")
+    implementation("com.github.bumptech.glide:glide:5.0.10")
     annotationProcessor("com.github.bumptech.glide:compiler:5.0.10") // For Glide's annotation processing
 
     // PDF generation with iText
