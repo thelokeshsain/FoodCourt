@@ -54,7 +54,7 @@ dependencies {
     implementation("com.itextpdf:itextg:5.5.10")
 
 
-    implementation("com.cashfree.pg:api:2.1.23")
+    implementation("com.cashfree.pg:api:2.8.1")
     implementation("com.cashfree.pg:core:2.0.1")
 
     implementation ("com.google.code.gson:gson:2.8.8")
