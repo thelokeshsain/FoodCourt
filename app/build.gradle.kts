@@ -48,7 +48,7 @@ dependencies {
 
     // Image loading (Glide)
     implementation("com.github.bumptech.glide:glide:4.12.0")
-    annotationProcessor("com.github.bumptech.glide:compiler:4.12.0") // For Glide's annotation processing
+    annotationProcessor("com.github.bumptech.glide:compiler:5.0.10") // For Glide's annotation processing
 
     // PDF generation with iText
     implementation("com.itextpdf:itextg:5.5.10")
